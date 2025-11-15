@@ -1,9 +1,13 @@
 {
+  "name": "proyecto-final",
+  "version": "1.0.0",
+  "description": "Servidor Express para API de jugos",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
   "dependencies": {
-<<<<<<< Updated upstream
-    "express": "^5.1.0"
-  }
-=======
     "cors": "^2.8.5",
     "express": "^4.21.2"
   },
@@ -18,5 +22,4 @@
   ],
   "author": "Lautaro Cardozo y Lucía Silva",
   "license": "MIT"
->>>>>>> Stashed changes
 }
